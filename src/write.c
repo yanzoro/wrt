@@ -1,3 +1,9 @@
+/*
+ a program to write data to a file
+
+ check the LICENSE file for license details
+*/
+
 #include <stdio.h>
 
 int main(int argc, char **argv)
