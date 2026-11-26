@@ -11,3 +11,6 @@ to also install it on your system, run `sudo make install` or `doas make install
 
 ## license
 this project uses the x11 license
+
+## repositories
+this project is in [github](https://github.com/yanzoro/write) and [codeberg](https://codeberg.org/yanzoro/write)
