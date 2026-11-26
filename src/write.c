@@ -12,5 +12,12 @@ int main(int argc, char **argv)
 		perror("write");
 		return 1;	
 	}
+
+	int i;
+	for(i = 1; i < argc - 1; i++) {
+		fprintf(file, "%s", argv[i]);
+		if(i < argc - 2)
+			fprintf(file, " ");	
+	}
 	return 0;
 }
