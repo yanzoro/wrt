@@ -11,7 +11,7 @@ int
 main(int argc, char **argv)
 {
 	if(argc < 2) {
-		fprintf(stderr, "usage: %s filename\n", argv[0]);
+		fprintf(stderr, "usage: %s [data] filename\n", argv[0]);
 		exit(EXIT_FAILURE);	
 	}
 	FILE *file = fopen(argv[argc - 1], "w");
