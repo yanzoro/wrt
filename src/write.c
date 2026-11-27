@@ -5,19 +5,20 @@
 */
 
 #include <stdio.h>
+#include <stdlib.h>
 
 int 
 main(int argc, char **argv)
 {
 	if(argc < 2) {
 		fprintf(stderr, "usage: %s filename\n", argv[0]);
-		return 1;	
+		exit(EXIT_FAILURE);	
 	}
 	FILE *file = fopen(argv[argc - 1], "w");
 
 	if(file == NULL) {
 		perror("write");
-		return 1;	
+		exit(EXIT_FAILURE);	
 	}
 
 	int i;
@@ -26,5 +27,5 @@ main(int argc, char **argv)
 		if(i < argc - 2)
 			fprintf(file, " ");	
 	}
-	return 0;
+	exit(EXIT_SUCCESS);
 }
