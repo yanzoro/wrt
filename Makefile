@@ -1,18 +1,18 @@
 CC ?= cc
 PREFIX ?= /usr/local
 
-write: src/write.c
-	$(CC) -Wall -Wextra src/write.c -o write
+wrt: src/wrt.c
+	$(CC) -Wall -Wextra src/wrt.c -o wrt
 
-install: write
+install: wrt
 	mkdir -p $(DESTDIR)$(PREFIX)/bin
-	cp -f write $(DESTDIR)$(PREFIX)/bin
-	chmod 755 $(DESTDIR)$(PREFIX)/bin/write
+	cp -f wrt $(DESTDIR)$(PREFIX)/bin
+	chmod 755 $(DESTDIR)$(PREFIX)/bin/wrt
 
 uninstall:
-	rm -f $(DESTDIR)$(PREFIX)/bin/write
+	rm -f $(DESTDIR)$(PREFIX)/bin/wrt
 
 clean:
-	rm -f write
+	rm -f wrt
 
 .PHONY: install uninstall clean
